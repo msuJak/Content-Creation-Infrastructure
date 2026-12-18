@@ -1,0 +1,19 @@
+# أسرار ومفاتيح: عمرها ما تتدفع
+.env
+*.key
+*.pem
+
+# بيئة بايثون
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# موديلات ونواتج كبيرة
+models/
+output/
+*.wav
+*.mp3
+*.mp4
+*.srt
+!Workflows/*.md
